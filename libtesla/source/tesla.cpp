@@ -242,57 +242,56 @@ Color s2ToggleCircleColor;
 // Prepare a map of default settings
 constexpr ThemeDefault defaultThemeSettings[] = {
     // Must stay sorted alphabetically for binary search
-    {"bad_ram_text_color",              "FF0000"},
+    {"bad_ram_text_color",              "F63345"},
     {"banner_version_text_color",       "AAAAAA"},
-    {"battery_charging_color",          "00FF00"},
-    {"battery_color",                   "FFFF45"},
-    {"battery_low_color",               "FF0000"},
+    {"battery_charging_color",          "1BE218"},
+    {"battery_color",                   "3CDD88"},
+    {"battery_low_color",               "F63345"},
     {"bg_alpha",                        "13"},
     {"bg_color",                        "000000"},
     {"bottom_button_color",             "FFFFFF"},
-    {"bottom_separator_color",          "FFFFFF"},
+    {"bottom_separator_color",          "6A6A6A"},
     {"bottom_text_color",               "FFFFFF"},
-    {"unfocused_color",                 "666666"},
     {"click_alpha",                     "7"},
-    {"click_color",                     "7777CC"},
+    {"click_color",                     "48ACF7"},
     {"click_text_color",                "FFFFFF"},
     {"clock_color",                     "FFFFFF"},
     {"default_overlay_color",           "FFFFFF"},
     {"default_package_color",           "FFFFFF"},
-    {"default_script_color",            "FF33FF"},
-    {"dynamic_logo_color_1",            "EEEE77"},
-    {"dynamic_logo_color_2",            "EE7777"},
+    {"default_script_color",            "FFFFFF"},
+    {"dynamic_logo_color_1",            "C9F1FF"},
+    {"dynamic_logo_color_2",            "4BCDF9"},
     {"header_separator_color",          "FFFFFF"},
     {"header_text_color",               "FFFFFF"},
-    {"healthy_ram_text_color",          "00FF00"},
+    {"healthy_ram_text_color",          "3CDD88"},
     {"highlight_color_1",               "2288CC"},
     {"highlight_color_2",               "88FFFF"},
-    {"highlight_color_3",               "FFFF45"},
-    {"highlight_color_4",               "F7253E"},
-    {"inprogress_text_color",           "FFFF45"},
-    {"invalid_text_color",              "FF0000"},
+    {"highlight_color_3",               "3CDD88"},
+    {"highlight_color_4",               "2CD2B1"},
+    {"inprogress_text_color",           "3CDD88"},
+    {"invalid_text_color",              "F63345"},
     {"invert_bg_click_color",           "false"},
-    {"logo_color_1",                    "FFFFFF"},
-    {"logo_color_2",                    "8888CC"},
+    {"logo_color_1",                    "4BCDF9"},
+    {"logo_color_2",                    "FFFFFF"},
     {"neutral_ram_text_color",          "FFAA00"},
     {"notification_border_color",       "555555"},
     {"notification_text_color",         "FFFFFF"},
-    {"notification_title_color",        "FFFFFF"},
     {"notification_time_color",         "AAAAAA"},
-    {"off_text_color",                  "AAAAAA"},
-    {"on_text_color",                   "00FFDD"},
+    {"notification_title_color",        "FFFFFF"},
+    {"off_text_color",                  "808080"},
+    {"on_text_color",                   "48ACF7"},
     {"overlay_text_color",              "FFFFFF"},
     {"overlay_version_text_color",      "AAAAAA"},
     {"package_text_color",              "FFFFFF"},
     {"package_version_text_color",      "AAAAAA"},
     {"progress_alpha",                  "7"},
-    {"progress_color",                  "253EF7"},
-    {"s2_alt_highlight_color_1",        "FFAA11"},
-    {"s2_alt_highlight_color_2",        "FFFF00"},
-    {"s2_alt_highlight_color_3",        "FF0088"},
-    {"s2_alt_highlight_color_3_deep",   "FF1100"},
-    {"s2_alt_highlight_color_4",        "FF22DD"},
-    {"s2_alt_highlight_color_4_deep",   "FF3322"},
+    {"progress_color",                  "2597F7"},
+    {"s2_alt_highlight_color_1",        "0066FF"},
+    {"s2_alt_highlight_color_2",        "8877FF"},
+    {"s2_alt_highlight_color_3",        "EEFFFF"},
+    {"s2_alt_highlight_color_3_deep",   "AAEEFF"},
+    {"s2_alt_highlight_color_4",        "FFDDDD"},
+    {"s2_alt_highlight_color_4_deep",   "FFBBBB"},
     {"s2_highlight_color_1",            "0066FF"},
     {"s2_highlight_color_2",            "8877FF"},
     {"s2_highlight_color_3",            "EEFFFF"},
@@ -302,54 +301,55 @@ constexpr ThemeDefault defaultThemeSettings[] = {
     {"s2_radio_inner_color",            "FFFFFF"},
     {"s2_radio_inprogress_color",       "9933EE"},
     {"s2_radio_ring_color",             "666666"},
-    {"s2_radio_selected_color",         "0066EE"},
-    {"s2_table_border_color_1",         "7755FF"},
-    {"s2_table_border_color_2",         "6644FF"},
-    {"s2_table_border_color_3",         "779999"},
-    {"s2_table_border_color_3_deep",    "665577"},
-    {"s2_table_border_color_4",         "AA9988"},
-    {"s2_table_border_color_4_deep",    "775555"},
+    {"s2_radio_selected_color",         "48ACF7"},
+    {"s2_table_border_color_1",         "0066FF"},
+    {"s2_table_border_color_2",         "8877FF"},
+    {"s2_table_border_color_3",         "EEFFFF"},
+    {"s2_table_border_color_3_deep",    "AAEEFF"},
+    {"s2_table_border_color_4",         "FFDDDD"},
+    {"s2_table_border_color_4_deep",    "FFBBBB"},
     {"s2_toggle_circle_color",          "FFFFFF"},
-    {"s2_toggle_off_color",             "555555"},
-    {"s2_toggle_on_color",              "0066EE"},
-    {"s2_widget_border_color_1",        "7755FF"},
-    {"s2_widget_border_color_2",        "FCFC6E"},
-    {"s2_widget_border_color_3",        "5AF291"},
-    {"s2_widget_border_color_3_deep",   "5A91F2"},
-    {"s2_widget_border_color_4",        "F2B7ED"},
-    {"s2_widget_border_color_4_deep",   "F2915A"},
-    {"scrollbar_color",                 "555555"},
+    {"s2_toggle_off_color",             "808080"},
+    {"s2_toggle_on_color",              "48ACF7"},
+    {"s2_widget_border_color_1",        "0066FF"},
+    {"s2_widget_border_color_2",        "8877FF"},
+    {"s2_widget_border_color_3",        "EEFFFF"},
+    {"s2_widget_border_color_3_deep",   "AAEEFF"},
+    {"s2_widget_border_color_4",        "FFDDDD"},
+    {"s2_widget_border_color_4_deep",   "FFBBBB"},
+    {"scrollbar_color",                 "6A6A6A"},
     {"scrollbar_wall_color",            "AAAAAA"},
-    {"selection_bg_alpha",              "11"},
+    {"selection_bg_alpha",              "7"},
     {"selection_bg_color",              "000000"},
-    {"selection_star_color",            "FFFFFF"},
-    {"selection_text_color",            "9ED0FF"},
-    {"selection_value_text_color",      "FF7777"},
+    {"selection_star_color",            "FFAA00"},
+    {"selection_text_color",            "FFFFFF"},
+    {"selection_value_text_color",      "48ACF7"},
     {"separator_alpha",                 "15"},
-    {"separator_color",                 "404040"},
-    {"star_color",                      "FFFFFF"},
-    {"table_bg_alpha",                  "12"},
-    {"table_bg_color",                  "000000"},
+    {"separator_color",                 "6A6A6A"},
+    {"star_color",                      "FFAA00"},
+    {"table_bg_alpha",                  "7"},
+    {"table_bg_color",                  "3F3F3F"},
     {"table_border_color",              "555555"},
-    {"table_info_text_color",           "9ED0FF"},
-    {"table_section_text_color",        "FFFFFF"},
+    {"table_info_text_color",           "FFFFFF"},
+    {"table_section_text_color",        "22DDFF"},
     {"temperature_color",               "FFFFFF"},
     {"text_color",                      "FFFFFF"},
-    {"text_separator_color",            "404040"},
-    {"top_separator_color",             "404040"},
-    {"trackbar_empty_color",            "404040"},
-    {"trackbar_full_color",             "00FFDD"},
-    {"trackbar_slider_border_color",    "505050"},
-    {"trackbar_slider_color",           "606060"},
+    {"text_separator_color",            "6A6A6A"},
+    {"top_separator_color",             "6A6A6A"},
+    {"trackbar_empty_color",            "6A6A6A"},
+    {"trackbar_full_color",             "48ACF7"},
+    {"trackbar_slider_border_color",    "6A6A6A"},
+    {"trackbar_slider_color",           "808080"},
     {"trackbar_slider_malleable_color", "A0A0A0"},
-    {"ult_overlay_text_color",          "9ED0FF"},
-    {"ult_overlay_version_text_color",  "00FFDD"},
-    {"ult_package_text_color",          "9ED0FF"},
-    {"ult_package_version_text_color",  "00FFDD"},
-    {"warning_text_color",              "FF7777"},
-    {"widget_backdrop_alpha",           "12"},
+    {"ult_overlay_text_color",          "48ACF7"},
+    {"ult_overlay_version_text_color",  "48ACF7"},
+    {"ult_package_text_color",          "48ACF7"},
+    {"ult_package_version_text_color",  "48ACF7"},
+    {"unfocused_color",                 "6A6A6A"},
+    {"warning_text_color",              "F63345"},
+    {"widget_backdrop_alpha",           "7"},
     {"widget_backdrop_color",           "000000"},
-    {"widget_border_color",             "8888CC"}
+    {"widget_border_color",             "6A6A6A"}
 };
 const size_t defaultThemeSettingsCount = sizeof(defaultThemeSettings) / sizeof(defaultThemeSettings[0]);
 
@@ -886,9 +886,6 @@ namespace impl {
     
         // Key combo — ultrahand first, tesla as fallback
         u64 decodedKeys = hlp::comboStringToKeys(getStr(ult::KEY_COMBO_STR.c_str()));
-        if (!decodedKeys)
-            decodedKeys = hlp::comboStringToKeys(
-                ult::parseValueFromIniSection(ult::TESLA_CONFIG_INI_PATH, ult::TESLA_STR, ult::KEY_COMBO_STR));
         if (decodedKeys) tsl::cfg::launchCombo = decodedKeys;
     
         ult::currentWallpaperName = getStr("current_wallpaper");   // its black level: wallpaper.ini
@@ -899,8 +896,8 @@ namespace impl {
         if (ult::datetimeFormat.empty()) ult::datetimeFormat = ult::DEFAULT_DT_FORMAT;
     
         // Language
-        std::string lang = getStr(ult::DEFAULT_LANG_STR.c_str(), "en");
-        if (lang.empty()) lang = "en";
+        std::string lang = getStr(ult::DEFAULT_LANG_STR.c_str(), "ko");
+        if (lang.empty()) lang = "ko";
     
         #ifdef UI_OVERRIDE_PATH
         {
@@ -927,7 +924,7 @@ namespace impl {
         ult::useNotifications       = getBool("notifications",        true);
         ult::useNotificationsHotkey = getBool("notifications_hotkey", true);
         ult::useSwitch2Notifications = getBool("notifications_switch_2_style", true);
-        ult::silenceNotifications   = getBool("silence_notifications");
+        ult::silenceNotifications   = getBool("silence_notifications", true);
         ult::useSoundEffects        = getBool("sound_effects",        true);
         // Haptics default to the pre-2.6.0 "haptic_feedback" value (otherwise button off, touch on)
         ult::useButtonHaptics       = getBool("button_haptics", getBool("haptic_feedback"));
@@ -957,19 +954,19 @@ namespace impl {
     
         // Widget / display flags — shared
         ult::hideClock              = getBool("hide_clock");
-        ult::hideBattery            = getBool("hide_battery",            true);
+        ult::hideBattery            = getBool("hide_battery",            false);
         ult::hidePCBTemp            = getBool("hide_pcb_temp",           true);
-        ult::hideSOCTemp            = getBool("hide_soc_temp",           true);
+        ult::hideSOCTemp            = getBool("hide_soc_temp",           false);
         ult::dynamicWidgetColors    = getBool("dynamic_widget_colors",   true);
-        ult::dynamicWidgetBorder    = getBool("dynamic_widget_border",   false);
+        ult::dynamicWidgetBorder    = getBool("dynamic_widget_border",   true);
         ult::hideWidgetBackdrop     = getBool("hide_widget_backdrop");
         ult::hideWidgetBorder       = getBool("hide_widget_border");
         ult::centerWidgetAlignment  = getBool("center_widget_alignment", true);
         ult::extendedWidgetBackdrop = getBool("extended_widget_backdrop", true); // inverted: true = off
-        ult::useDynamicLogo         = getBool("dynamic_logo",            false);
+        ult::useDynamicLogo         = getBool("dynamic_logo",            true);
         ult::useUniformLogo         = getBool("uniform_logo",            false);
         ult::useSwitch2Style        = getBool("switch_2_style",          false);
-        ult::useFrostedGlass        = getBool("frosted_glass",           false);
+        ult::useFrostedGlass        = getBool("frosted_glass",           true);
         ult::useGlassLayer          = getBool("full_color_glass",        true);
         ult::glassDarkness          = static_cast<u8>(std::max(0, std::min(ult::stoi(getStr("glass_darkness", "5")), 12)));
         ult::glassBlurRadius        = static_cast<u8>(std::max(1, std::min(ult::stoi(getStr("glass_blur_radius", "1")), 7)));
@@ -988,7 +985,7 @@ namespace impl {
     
         #if IS_LAUNCHER_DIRECTIVE
         // Launcher-only vars that live in ult:: or global scope — readable here
-        hideHidden               = getBool("hide_hidden");
+        hideHidden               = getBool("hide_hidden", true);
         ult::usePageSwap         = getBool("page_swap");
         ult::useRightAlignment   = getBool("right_alignment");
         #endif

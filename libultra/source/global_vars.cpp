@@ -53,7 +53,6 @@ namespace ult {
     // Paths
     const std::string SETTINGS_PATH               = BASE_CONFIG_PATH;
     const std::string ULTRAHAND_CONFIG_INI_PATH   = BASE_CONFIG_PATH + CONFIG_FILENAME;
-    const std::string TESLA_CONFIG_INI_PATH       = TESLA_CONFIG_PATH + CONFIG_FILENAME;
     const std::string LANG_PATH                   = BASE_CONFIG_PATH + "lang/";
     const std::string THEMES_PATH                 = BASE_CONFIG_PATH + "themes/";
     const std::string WALLPAPERS_PATH             = BASE_CONFIG_PATH + "wallpapers/";
@@ -88,13 +87,12 @@ namespace ult {
     };
 
     // GitHub URLs
-    const std::string GITHUB_BASE_URL               = "https://github.com/ppkantorski/";
-    const std::string GITHUB_RAW_BASE_URL           = "https://raw.githubusercontent.com/ppkantorski/";
+    const std::string GITHUB_BASE_URL               = "https://github.com/Yorunokyujitsu/";
+    const std::string GITHUB_RAW_BASE_URL           = "https://raw.githubusercontent.com/Yorunokyujitsu/";
     const std::string ULTRAHAND_REPO_URL            = GITHUB_BASE_URL + "Ultrahand-Overlay/";
     const std::string INCLUDED_THEME_FOLDER_URL     = GITHUB_RAW_BASE_URL + "Ultrahand-Overlay/main/themes/";
     const std::string LATEST_RELEASE_INFO_URL       = GITHUB_RAW_BASE_URL + "Ultrahand-Overlay/main/RELEASE.ini";
     const std::string LATEST_UPDATER_INI_URL        = ULTRAHAND_REPO_URL + "releases/latest/download/update.ini";
-    const std::string UPDATER_PAYLOAD_URL           = GITHUB_RAW_BASE_URL + "Ultrahand-Overlay/main/payloads/ultrahand_updater.bin";
 
     // Launch options
     const std::string LAUNCH_ARGS_STR       = "launch_args";
@@ -105,12 +103,10 @@ namespace ult {
     const std::string USE_LOGGING_STR       = "use_logging";
 
     // Combos
-    CONSTEXPR_STRING std::string TESLA_COMBO_STR       = "L+DDOWN+RS";
-    CONSTEXPR_STRING std::string ULTRAHAND_COMBO_STR   = "ZL+ZR+DDOWN";
+    CONSTEXPR_STRING std::string ULTRAHAND_COMBO_STR   = "L+DDOWN+RS";
 
     // System / mode strings
     CONSTEXPR_STRING std::string FUSE_STR         = "fuse";
-    CONSTEXPR_STRING std::string TESLA_STR        = "tesla";
     CONSTEXPR_STRING std::string ERISTA_STR       = "erista";
     CONSTEXPR_STRING std::string MARIKO_STR       = "mariko";
     CONSTEXPR_STRING std::string HANDHELD_STR     = "handheld";
@@ -186,7 +182,7 @@ namespace ult {
     CONSTEXPR_STRING std::string LAUNCH_SYMBOL       = "\uE072";
     CONSTEXPR_STRING std::string DIVIDER_SYMBOL      = "";
     CONSTEXPR_STRING std::string NOTIFY_HEADER       = "  ";
-    CONSTEXPR_STRING std::string HOLD_A_SYMBOL       = "";
+    CONSTEXPR_STRING std::string HOLD_A_SYMBOL       = " ";
 
     const std::vector<std::string> THROBBER_SYMBOLS = {"", "", "", "", "", "", "", ""};
 
