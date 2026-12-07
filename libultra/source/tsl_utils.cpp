@@ -665,7 +665,7 @@ namespace ult {
     bool useNotificationsHotkey = true;
     bool useSwitch2Notifications = true;
     bool useStartupNotification = true;
-    bool silenceNotifications = false;
+    bool silenceNotifications = true;
     bool useSoundEffects = true;
     bool useButtonHaptics = false;
     bool useTouchHaptics = true;
@@ -704,7 +704,7 @@ namespace ult {
     bool useStickNavigation = true;
     bool usePageSwap = false;
     bool useSwitch2Style = true;
-    bool useFrostedGlass = false;
+    bool useFrostedGlass = true;
     std::atomic<bool> glassFallback{false};
     u8 glassDarkness = 5;
     u8 glassBlurRadius = 1;
@@ -713,7 +713,7 @@ namespace ult {
     bool glassLog = false;
 #endif
     bool useGlassLayer = true;
-    bool useDynamicLogo = false;
+    bool useDynamicLogo = true;
     bool useUniformLogo = false;
     bool useDynamicTableColors = true;
     bool useSelectionBG = true;
@@ -793,8 +793,8 @@ namespace ult {
         { HidNpadButton_Right, "DRIGHT", "\uE0EE" }, { HidNpadButton_Down, "DDOWN", "\uE0EC" },
         { HidNpadButton_A, "A", "\uE0E0" }, { HidNpadButton_B, "B", "\uE0E1" },
         { HidNpadButton_X, "X", "\uE0E2" }, { HidNpadButton_Y, "Y", "\uE0E3" },
-        { HidNpadButton_StickL, "LS", "\uE08A" }, { HidNpadButton_StickR, "RS", "\uE08B" },
-        { HidNpadButton_Minus, "MINUS", "\uE0B6" }, { HidNpadButton_Plus, "PLUS", "\uE0B5" }
+        { HidNpadButton_StickL, "LS", "\uE104" }, { HidNpadButton_StickR, "RS", "\uE105" },
+        { HidNpadButton_Minus, "MINUS", "\uE0F2" }, { HidNpadButton_Plus, "PLUS", "\uE0F1" }
     }};
 
     // The glyph for a button name ("ZL" -> its icon), or nullptr. KEYS_INFO's names are
@@ -926,6 +926,8 @@ namespace ult {
     #endif
     std::string STICK_NAVIGATION;
     std::string HOLD_DURATION;
+    std::string HOLD_PRESS;
+    std::string HOLD_SEC;
 
     std::string FEATURE_SETTINGS;
     std::string OPAQUE_SCREENSHOTS;
@@ -1060,13 +1062,7 @@ namespace ult {
     std::string _CREATOR;
     std::string _ABOUT;
     std::string _CREDITS;
-    std::string SETTINGS_MENU;
-    std::string SCRIPT_OVERLAY;
     std::string STAR_FAVORITE;
-    std::string APP_SETTINGS;
-    std::string ON_MAIN_MENU;
-    std::string ON_A_COMMAND;
-    std::string ON_OVERLAY_PACKAGE;
     std::string ULTRAHAND_HAS_STARTED;
     std::string ULTRAHAND_HAS_RESTARTED;
     std::string NEW_UPDATE_IS_AVAILABLE;
@@ -1087,6 +1083,30 @@ namespace ult {
     std::string DOCKED;
     std::string AIRPLANE_MODE;
     std::string SLEEP_MODE;
+    // User guide
+    std::string KEYMAP_INFO;
+    std::string KEY_MOVE;
+    std::string KEY_MENU;
+    std::string KEY_SELECT;
+    // Boot package
+    std::string VOLUME_INFO;
+    std::string LAUNCHER_INFO;
+    std::string HEKATE_INFO;
+    std::string L4T_INFO;
+    std::string EMUMMC;
+    std::string EMUMMC_INFO;
+    std::string EMUMMC_NOT_FOUND;
+    std::string REBOOT_INFO;
+    std::string CFWBOOT_EMU;
+    std::string CFWBOOT_SYS;
+    std::string OFWBOOT;
+    std::string HEKATEHOME;
+    std::string ANDROID;
+    std::string LAKKA;
+    std::string UBUNTU;
+    // Device type
+    std::string OLD_DEVICE;
+    std::string NEW_DEVICE;
     #endif
 
     std::string INCOMPATIBLE_WARNING;
@@ -1146,6 +1166,9 @@ namespace ult {
     std::string OCT;
     std::string NOV;
     std::string DEC;
+    // Time
+    std::string AM_STR;
+    std::string PM_STR;
     #endif
 
 
@@ -1201,14 +1224,15 @@ namespace ult {
             {"Wednesday", &WEDNESDAY}, {"Thursday",  &THURSDAY},  {"Friday",    &FRIDAY},
             {"Saturday",  &SATURDAY},
             {"January",   &JANUARY},   {"February",  &FEBRUARY},  {"March",     &MARCH},
-            {"April",     &APRIL},     {"June",      &JUNE},      {"July",      &JULY},
-            {"August",    &AUGUST},    {"September", &SEPTEMBER}, {"October",   &OCTOBER},
-            {"November",  &NOVEMBER},  {"December",  &DECEMBER},
+            {"April",     &APRIL},     {"May",       &MAY},      {"June",      &JUNE},
+            {"July",      &JULY},      {"August",    &AUGUST},    {"September", &SEPTEMBER},
+            {"October",   &OCTOBER},   {"November",  &NOVEMBER},  {"December",  &DECEMBER},
             {"Sun", &SUN}, {"Mon", &MON}, {"Tue", &TUE}, {"Wed", &WED},
             {"Thu", &THU}, {"Fri", &FRI}, {"Sat", &SAT},
             {"Jan", &JAN}, {"Feb", &FEB}, {"Mar", &MAR}, {"Apr", &APR},
             {"May", &MAY_ABBR}, {"Jun", &JUN}, {"Jul", &JUL}, {"Aug", &AUG},
             {"Sep", &SEP}, {"Oct", &OCT}, {"Nov", &NOV}, {"Dec", &DEC},
+            {"AM", &AM_STR}, {"PM", &PM_STR},
         };
     
         std::string result = timeStr;
@@ -1248,6 +1272,10 @@ namespace ult {
                 {"Reboot", &REBOOT}, {"Shutdown", &SHUTDOWN}, {"Reboot To", &REBOOT_TO},
                 {"INI Entry", &INI_ENTRY}, {"Boot Entry", &BOOT_ENTRY},
                 {"Sleep Mode", &SLEEP_MODE}, {"Airplane Mode", &AIRPLANE_MODE}, {"Controls", &CONTROLS},
+                // ASAP
+                {"OFWBOOT", &OFWBOOT}, {"HEKATEHOME", &HEKATEHOME},
+                {"EMUMMC", &EMUMMC}, {"CFWBOOT_EMU", &CFWBOOT_EMU}, {"CFWBOOT_SYS", &CFWBOOT_SYS},
+                {"ANDROID", &ANDROID}, {"LAKKA", &LAKKA}, {"UBUNTU", &UBUNTU},
             };
             for (const auto& n : kNames) {
                 if (text.compare(start, std::string::npos, n.name) == 0) {
@@ -2255,7 +2283,7 @@ namespace ult {
     
     
     // Time implementation
-    CONSTEXPR_STRING std::string DEFAULT_DT_FORMAT = "%a %T";
+    CONSTEXPR_STRING std::string DEFAULT_DT_FORMAT = "%T %a";
     std::string datetimeFormat = DEFAULT_DT_FORMAT;
     
     
@@ -2276,11 +2304,11 @@ namespace ult {
         auto ultrahandSection = getKeyValuePairsFromSection(ULTRAHAND_CONFIG_INI_PATH, ULTRAHAND_PROJECT_NAME);
         
         hideClock             = getBoolFromSection(ultrahandSection, "hide_clock",               false);
-        hideBattery           = getBoolFromSection(ultrahandSection, "hide_battery",             true);
-        hideSOCTemp           = getBoolFromSection(ultrahandSection, "hide_soc_temp",            true);
+        hideBattery           = getBoolFromSection(ultrahandSection, "hide_battery",             false);
+        hideSOCTemp           = getBoolFromSection(ultrahandSection, "hide_soc_temp",            false);
         hidePCBTemp           = getBoolFromSection(ultrahandSection, "hide_pcb_temp",            true);
         dynamicWidgetColors   = getBoolFromSection(ultrahandSection, "dynamic_widget_colors",    true);
-        dynamicWidgetBorder   = getBoolFromSection(ultrahandSection, "dynamic_widget_border",    false);
+        dynamicWidgetBorder   = getBoolFromSection(ultrahandSection, "dynamic_widget_border",    true);
         hideWidgetBackdrop    = getBoolFromSection(ultrahandSection, "hide_widget_backdrop",     false);
         hideWidgetBorder      = getBoolFromSection(ultrahandSection, "hide_widget_border",       false);
         centerWidgetAlignment = getBoolFromSection(ultrahandSection, "center_widget_alignment",  true);
@@ -2433,9 +2461,9 @@ namespace ult {
         // Load INI data once instead of 6 separate file reads
         auto ultrahandSection = getKeyValuePairsFromSection(ULTRAHAND_CONFIG_INI_PATH, ULTRAHAND_PROJECT_NAME);
         
-        cleanVersionLabels  = getBoolFromSection(ultrahandSection, "clean_version_labels",  false);
+        cleanVersionLabels  = getBoolFromSection(ultrahandSection, "clean_version_labels",  true);
         hideOverlayVersions = getBoolFromSection(ultrahandSection, "hide_overlay_versions", false);
-        hidePackageVersions = getBoolFromSection(ultrahandSection, "hide_package_versions", false);
+        hidePackageVersions = getBoolFromSection(ultrahandSection, "hide_package_versions", true);
     }
     #endif
     

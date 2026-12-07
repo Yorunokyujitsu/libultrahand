@@ -298,7 +298,7 @@ namespace ult {
     #define KEY_LEFT  (ult::useStickNavigation ? HidNpadButton_AnyLeft  : HidNpadButton_Left)
     #define KEY_RIGHT (ult::useStickNavigation ? HidNpadButton_AnyRight : HidNpadButton_Right)
     
-    #define SCRIPT_KEY HidNpadButton_Minus
+    #define SCRIPT_KEY 0ULL
     #define SYSTEM_SETTINGS_KEY HidNpadButton_Plus
     #define SETTINGS_KEY HidNpadButton_Y
     #define STAR_KEY HidNpadButton_X
@@ -427,6 +427,8 @@ namespace ult {
     #endif
     extern std::string STICK_NAVIGATION;
     extern std::string HOLD_DURATION;
+    extern std::string HOLD_PRESS;
+    extern std::string HOLD_SEC;
 
     extern std::string FEATURE_SETTINGS;
     extern std::string OPAQUE_SCREENSHOTS;
@@ -565,13 +567,7 @@ namespace ult {
     extern std::string _ABOUT;
     extern std::string _CREDITS;
 
-    extern std::string SETTINGS_MENU;
-    extern std::string SCRIPT_OVERLAY;
     extern std::string STAR_FAVORITE;
-    extern std::string APP_SETTINGS;
-    extern std::string ON_MAIN_MENU;
-    extern std::string ON_A_COMMAND;
-    extern std::string ON_OVERLAY_PACKAGE;
 
     extern std::string ULTRAHAND_HAS_STARTED;
     extern std::string ULTRAHAND_HAS_RESTARTED;
@@ -596,6 +592,30 @@ namespace ult {
     extern std::string DOCKED;
     extern std::string AIRPLANE_MODE;
     extern std::string SLEEP_MODE;
+    // User guide
+    extern std::string KEYMAP_INFO;
+    extern std::string KEY_MOVE;
+    extern std::string KEY_MENU;
+    extern std::string KEY_SELECT;
+    // Boot package
+    extern std::string VOLUME_INFO;
+    extern std::string LAUNCHER_INFO;
+    extern std::string HEKATE_INFO;
+    extern std::string L4T_INFO;
+    extern std::string EMUMMC;
+    extern std::string EMUMMC_INFO;
+    extern std::string EMUMMC_NOT_FOUND;
+    extern std::string REBOOT_INFO;
+    extern std::string CFWBOOT_EMU;
+    extern std::string CFWBOOT_SYS;
+    extern std::string OFWBOOT;
+    extern std::string HEKATEHOME;
+    extern std::string ANDROID;
+    extern std::string LAKKA;
+    extern std::string UBUNTU;
+    // Device type
+    extern std::string OLD_DEVICE;
+    extern std::string NEW_DEVICE;
     #endif
 
     extern std::string INCOMPATIBLE_WARNING;
@@ -661,6 +681,9 @@ namespace ult {
     extern std::string OCT;
     extern std::string NOV;
     extern std::string DEC;
+    // Time
+    extern std::string AM_STR;
+    extern std::string PM_STR;
     #endif
     
     // Constant string definitions (English)
